@@ -1,0 +1,4 @@
+# Copy to local.properties (git-ignored) and fill in, or use environment variables.
+spring.datasource.password=CHANGE_ME
+razorpay.key-id=rzp_test_xxxxxxxx
+razorpay.key-secret=CHANGE_ME
